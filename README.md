@@ -235,7 +235,7 @@ elif 'who is god' in text:
 ## 👨‍💻 Author
 
 **Manojkumar**  
-📧 [E-mail](manojkumarnagaraj1986@gmail.com)  
+📧 [E-mail](mailto:manojkumarnagaraj1986@gmail.com)  
 🔗 [LinkedIn](http://linkedin.com/in/manoj-kumar77/)  
 🐙 [GitHub](http://github.com/manojkumarnagaraj1986-creator)
 
